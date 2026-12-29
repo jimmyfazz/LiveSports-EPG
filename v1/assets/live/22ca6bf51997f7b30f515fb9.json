@@ -1,1 +1,0 @@
-{"events":[{"display_state":"finished","finished_at_utc":"2026-12-29T05:22:14Z","id":"api-sports-nfl:21752","score":{"away":10,"home":17,"observed_at":"2026-12-29T05:22:14Z","period":"FT","source":"api_sports_nfl"},"status_normalized":"finished","status_observed_at":"2026-12-29T05:22:14Z"}],"generated_at":"2026-12-29T05:22:14Z","schema":"sli.live/1"}
