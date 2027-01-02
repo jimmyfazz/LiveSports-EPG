@@ -1,0 +1,1 @@
+{"events":[{"display_state":"live","id":"api-sports:1593735","live_until_utc":"2027-01-02T06:00:56Z","score":{"away":1,"home":1,"observed_at":"2027-01-02T04:50:56Z","period":"HT","source":"api_sports"},"state_until_utc":"2027-01-02T06:00:56Z","status_normalized":"live","status_observed_at":"2027-01-02T04:50:56Z"}],"generated_at":"2027-01-02T04:50:56Z","schema":"sli.live/1"}
