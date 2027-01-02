@@ -1,1 +1,0 @@
-{"events":[{"display_state":"finished","id":"football-data:558473","status_normalized":"unknown","status_observed_at":"2027-01-02T13:24:59Z"},{"display_state":"should_be_on","id":"football-data:564807","state_until_utc":"2027-01-02T15:30:00Z","status_normalized":"unknown","status_observed_at":"2027-01-02T15:00:05Z"}],"generated_at":"2027-01-02T15:00:05Z","schema":"sli.live/1"}
